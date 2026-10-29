@@ -47,13 +47,12 @@ Late payments, payments to a replaced invoice, and bills started too close to th
 | [`backend/docs/SYSTEM_DESIGN.md`](backend/docs/SYSTEM_DESIGN.md) | How the backend works, with diagrams |
 | `lib/`, `ios/`, `android/`, … | The Flutter app: onboarding, the order flow, wallet connection over Nostr Wallet Connect |
 | `docs/` | Notes on the app's bills flow, wallets and passkeys |
-| `server/` | An older fiat prototype (Express). Not used |
 
 ## What was built when
 
 The git history is kept as it happened.
 
-- **The Flutter app** began on 30 August 2026. Its sign-up, VTU screens and wallet connection are in the earlier commits.
+- **The Flutter app** was cut down to bills and crypto on 4 October 2026, from an earlier and larger ScorchePay prototype that isn't part of this repository. Its sign-up, VTU screens and wallet connection were built through October and are in the commit history.
 - **`backend/`**, with the hold-until-delivered Lightning payments, bill links, pricing, API docs and tests, was written for this hackathon in late October 2026. It was developed in a separate repository first and is added here as one commit.
 - Two small app fixes were made along the way: the onboarding "Get Started" redirect and the iOS minimum version.
 

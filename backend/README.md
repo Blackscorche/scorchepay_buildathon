@@ -5,9 +5,7 @@ The server behind the ScorchePay app: accounts and KYC, a bills API
 payments. It's built in Rust (axum, sqlx with Postgres, and ldk-node) and
 runs on **Mutinynet** (signet) for now.
 
-The Flutter app is at the root of this repository. The older Express
-`server/` folder next to it belongs to the fiat version of the app and
-isn't used here.
+The Flutter app is at the root of this repository.
 
 ## How a purchase works
 
